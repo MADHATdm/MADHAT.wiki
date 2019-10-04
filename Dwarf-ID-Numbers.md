@@ -1,4 +1,4 @@
-MADHAT includes PMF data and observed photon counts for 58 dwarf satellite galaxies and dwarf galaxy candidates.  Each dwarf is assigned an ID number.  To construct a dwarf set, the user can write a [dwarfset.dat] file, using the dwarf ID numbers to specify the dwarfs to be included in the set (see [Input Files and Formatting](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting) for more details).  For further information about these dwarfs and the pre-defined dwarf sets included in MADHAT, see (new arXiv paper).
+MADHAT includes PMF data and Fermi-LAT exposures and photon counts for 58 dwarf satellite galaxies and dwarf galaxy candidates.  Each dwarf is assigned an ID number.  To construct a dwarf set, the user can write a [dwarfset.dat] file, using the dwarf ID numbers to specify the dwarfs to be included in the set (see [Input Files and Formatting](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting) for more details).  For further information about these dwarfs and the pre-defined dwarf sets included in MADHAT, see (new arXiv paper).
 
 The following is a list of dwarf ID numbers for the 58 dwarfs included in MADHAT v1.0:
 
