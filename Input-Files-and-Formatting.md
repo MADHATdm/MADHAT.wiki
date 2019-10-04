@@ -31,17 +31,17 @@ To define a new dwarf set or enter new J-factor values, use the template SetTemp
 # +dJ: positive error in Log10(J)
 # -dJ: negative error in Log10(J)
 ###########################################################
-# ID    J       +dJ    -dJ
-6	    20.76    	.24   	.30
-10	   21.51	    .31	   .24
-14	   20.99    1.08	   .37
-23.  	20.57	    .36	   .21
-24	   20.58    	.48   	.35
-35.  	21.37    	.34	   .28
-38	   20.54   	2.15	   .39
-46	   21.63	    .44	   .28
+# ID          J       +dJ    -dJ
+6	    20.76     .24    .30
+10	    21.51     .31    .24
+14	    20.99    1.08    .37
+23          20.57     .36    .21
+24	    20.58     .48    .35
+35          21.37     .34    .28
+38	    20.54    2.15    .39
+46	    21.63     .44    .28
 ```
-where ID indicates the dwarf ID number (see Dwarf ID Numbers below), J is the Log10 of the J-factor, for J-factors specified in units of [GeV^2 cm^-5], and +/-dJ is the error in Log10(J).  For example, for dwarf ID 10:\
+where ID indicates the dwarf ID number (see [Dwarf ID Numbers](https://github.com/MADHATdm/MADHAT/wiki/Dwarf-ID-Numbers)), J is the Log10 of the J-factor, for J-factors specified in units of [GeV^2 cm^-5], and +/-dJ is the error in Log10(J).  For example, for dwarf ID 10:\
 Log10(J)=21.51\
 Log10(J+dJ)=21.51+0.31\
 Log10(J-dJ)=21.51-0.24
