@@ -9,7 +9,7 @@ where [options] are described below.
 
 ### Run Options
 
-There are three run options.  For Input File Formatting and Output Options and Formatting, see the relevant sections below.
+There are three run options.  For I/O details, see [Input Files and Formatting](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting) and [Output Format and Options](https://github.com/MADHATdm/MADHAT/wiki/Output-Format-and-Options).
 
 **Run Option A) Specify the set of dwarfs to be analyzed, the confidence level (beta) for Nbound, and the dark matter model parameters.**  This option requires three arguments to run:
 ```
