@@ -4,7 +4,7 @@ If Boost libraries are not already installed, start [here](https://github.com/MA
 
 Note: you must edit line 5 of the MADHAT `Makefile` so that it specifies the correct path and version for your Boost installation, eg.
 ```
-BOOST = [Path to Boost]/boost_1.70.0
+BOOST = [Path to Boost]/boost_1_70_0
 ``` 
 
 **To make the MADHAT executable, run the command `make` in the main MADHAT directory.**
