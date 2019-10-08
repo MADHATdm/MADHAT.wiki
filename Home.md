@@ -4,7 +4,7 @@ MADHAT is a numerical tool that implements a Fermi-LAT data-driven and model-ind
 
 If you use MADHAT, please cite the following papers:\
 [1] K. Boddy, D. Kumar, D. Marfatia, and P. Sandick, Phys.Rev. D97 (2018) no.9, 095031, [[https://arxiv.org/abs/1802.03826]](https://arxiv.org/abs/1802.03826) \
-[2] K. Boddy, S. Hill, J. Kumar, P. Sandick, and B. Shams Es Haghi, to appear.
+[2] K. Boddy, S. Hill, J. Kumar, P. Sandick, and B. Shams Es Haghi, [[https://arxiv.org/abs/1910.02890]](https://arxiv.org/abs/1910.02890)
 
 **MADHAT wiki contents:**\
 [Required Libraries](https://github.com/MADHATdm/MADHAT/wiki/Required-Libraries)\
