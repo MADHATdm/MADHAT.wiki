@@ -28,7 +28,7 @@ To define a new dwarf set or enter new J-factor values, use the template `SetTem
 # Ref:
 #
 # ID: ID of dwarf galaxy to be analyzed
-# J: log10 of the J-factor [GeV^2 cm^-5] corresponding to the dwarf galaxy
+# J: log10 of the J-factor [GeV^2 cm^-5] for the dwarf galaxy
 # +dJ: positive error in log10(J)
 # -dJ: negative error in log10(J)
 ###########################################################
