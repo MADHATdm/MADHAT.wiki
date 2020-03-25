@@ -25,6 +25,7 @@ To define a new dwarf set or enter new J-factor values, use the template `SetTem
 ############################################################
 # MADHAT (Model-Agnostic Dark Halo Analysis Tool) 
 # Dwarf Set: Template
+# Ref:
 #
 # ID: ID of dwarf galaxy to be analyzed
 # J: log10 of the J-factor [GeV^2 cm^-5] corresponding to the dwarf galaxy
