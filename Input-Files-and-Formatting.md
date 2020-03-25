@@ -51,7 +51,8 @@ The input file model.in must be located in the `Input` directory, and should hav
 ```<pre>
 ############################################################
 # MADHAT (Model-Agnostic Dark Halo Analysis Tool) 
-# Dark Matter Model File: dmtest
+# Dark Matter Model File: dmtest (b bbar from PPPC4DMID)
+# Ref: M. Cirelli et al. [arXiv:1012.4515]; P. Ciafaloni et al. [arXiv:1009.0224]
 #
 # mass: DM mass in GeV
 # spectrum: photon energy spectrum integrated from 1 to 100 GeV
