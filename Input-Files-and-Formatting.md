@@ -9,7 +9,7 @@ As described in [Running MADHHAT](), MADHAT can run with two, three, or four arg
 ### Dwarf Set Files
 
 PMFs for 58 dwarfs and dwarf candidates determined with Fermi-LAT Pass 8R3 are included in the MADHAT 1.0 distribution.  There are ten pre-defined dwarf sets, including selected dwarfs and J-factors for each, located in the directory `Input`: \
-Set1.dat [[Albert *et al.* (2017)](https://doi.org/10.3847/1538-4357/834/2/110)]\
+Set1.dat [[Geringer-Sameth, Koushiappas, & Walker (2013)](https://iopscience.iop.org/article/10.1088/0004-637X/801/2/74) and [Simon *et al.* (2015)](https://iopscience.iop.org/article/10.1088/0004-637X/808/1/95) as collected in [Albert *et al.* (2017)](https://doi.org/10.3847/1538-4357/834/2/110)]\
 Set1a.dat\
 Set1b.dat\
 Set1c.dat\
